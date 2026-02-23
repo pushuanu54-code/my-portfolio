@@ -1,4 +1,4 @@
-import { Container, Card, CardContent, Typography, Button, Box } from "@mui/material";
+import { Container, Card, CardContent, Typography,  Box } from "@mui/material";
 import { motion } from "framer-motion";
 
 function Hero() {
@@ -50,18 +50,7 @@ function Hero() {
                 Web Developer and Digital Marketing Executive
               </Typography>
 
-              <Button
-                variant="contained"
-                sx={{
-                  mt: 4,
-                  backgroundColor: "#00e5ff",
-                  "&:hover": { backgroundColor: "#00bcd4" },
-                }}
-                href="/resume.pdf"
-                download
-              >
-                Download Resume
-              </Button>
+              
             </CardContent>
           </Card>
         </motion.div>

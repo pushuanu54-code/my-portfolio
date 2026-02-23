@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 const skillsData = [
   {
     title: "Programming",
-    content: "React, HTML, CSS, JavaScript",
+    content: "React, HTML, CSS, JavaScript,MongoDB,Python",
     
   },
   {
@@ -29,7 +29,7 @@ const skillsData = [
   {
     title: "Other Skills",
     content:
-      "Statistics Basics, Communication, Problem-Solving, Business Insights",
+      "languages:Kannada,English and Telugu,  Problem-Solving, Intereted in Dancing and music",
   },
 ];
 
